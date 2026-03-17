@@ -1,0 +1,5 @@
+polygon = input ("Of which polygon do you want to calculate the area ? ")
+b = float(input("base?"))
+h = float(input ("height?"))
+area = (b*h)
+print ("The area of ", polygon, "is ", area)
